@@ -20,8 +20,9 @@ v8版本2021.1050+
 注意：2020.1000.1029之后的版本，由于使用的la域名，无法正常接收com域名在线更新推送。请手动更新升级！！！之前的版本正常可以跳过更新！
 请及时到 https://github.com/maccmspro/download 下载离线包升级！！！
 ![](https://i.ibb.co/hYNFt02/4-E01446-B-DFAB-4439-8913-C26-EAE72-B138.png)
+![](https://i.ibb.co/WkZQBTx/079-C4455-336-A-4-FF0-8-E46-2-B6-BDC59-A592.png)
 ![](https://i.ibb.co/q91bqx5/FB74-D26-D-86-E1-47-D2-A4-DF-099-DEACA2006.png)
-![](https://i.ibb.co/q91bqx5/FB74-D26-D-86-E1-47-D2-A4-DF-099-DEACA2006.png)
+
 以上是某资源群聊天内容，大量站长在统一时间反馈，加上la的作者也承认了。
 
 
