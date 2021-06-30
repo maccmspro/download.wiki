@@ -8,6 +8,14 @@
 
 大量重置referer的请求 但依然有浏览器不支持这种调用方式被我们抓出了日志
 
+涉及从maccms.la下载或者更新的所有版本
+v10
+
+2020.1000.1029以上 外加la版本最新的2022.1000.1099
+v8 
+
+2020.1043
+
 通过抓包得出是因为maccms.la最新版本加密的 player.js 手机端访问远程调用攻击js 
 
 http://union.maccms.la/html/top10.js
@@ -280,4 +288,5 @@ ios、安卓下载《http cather》即可在线抓包了 快去看看你网站�
 * ``https://zgwangzhan.com``
 
 
-唯一官方只有 maccms.com
+唯一github官方只有: https://github.com/maccmspro
+域名: https://maccms.pro
