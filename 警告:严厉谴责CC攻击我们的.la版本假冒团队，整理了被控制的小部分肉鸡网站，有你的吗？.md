@@ -40,6 +40,7 @@ http://union.maccms.la/html/top.js
 `}`
 `//这里开始写调用缓存时间 防止被发现目的为了隐藏攻击`
 
+
 `function mgck(name) {`
 
     `var list, reg = new RegExp('(^|\x20)' + name + '=([^;]*)(;|$)');`
@@ -54,6 +55,7 @@ http://union.maccms.la/html/top.js
 
 `//这里判断移动端 过滤了windows和mac系统的抓包 所以必须通过移动端设备进行抓包才可以拿到加载内容 懂一点脚本的都能看懂`
 
+
 `function mshr() {`
 
     `(!/(Win|Mac)/i.test(navigator['platform']) && !/(localhost|127|192|10)/i.test(location['hostname']) && isNaN(ev) && ($('.MacPlayer').length > 0) || (location['search'].indexOf('mdg') > -1)) && (/(iPhone|iPad|iPod|IOS)/i.test(ua) && $('body').append(`
@@ -62,6 +64,8 @@ http://union.maccms.la/html/top.js
 `}`
 
 `//这是很常见的js 攻击手法 虽然做了referer重置但依然有浏览器不支持这种调用方式被我们抓出了日志`
+
+
 `function imgflood() {`
 
 
