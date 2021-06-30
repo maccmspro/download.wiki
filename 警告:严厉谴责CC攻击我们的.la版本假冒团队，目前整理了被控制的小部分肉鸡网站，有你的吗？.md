@@ -92,6 +92,9 @@ ios、安卓下载《http cather》即可在线抓包了 快去看看你网站�
 
 看了下大部分都是海螺模版的站 应该是作者被la给忽悠了 虽然开发能力很强 但这智商也是堪忧 这么容易就被忽悠了去升级结果沦为肉鸡 
 
+唯一github官方只有: https://github.com/maccmspro
+域名: https://maccms.pro
+
 被控制为攻击肉鸡的域名列表如下:
 * ``http://1.mqdy.de``
 * ``http://154.197.154.48``
@@ -288,7 +291,3 @@ ios、安卓下载《http cather》即可在线抓包了 快去看看你网站�
 * ``https://xuejiancn.com``
 * ``https://xzdjc.com``
 * ``https://zgwangzhan.com``
-
-
-唯一github官方只有: https://github.com/maccmspro
-域名: https://maccms.pro
