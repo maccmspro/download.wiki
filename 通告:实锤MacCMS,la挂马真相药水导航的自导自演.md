@@ -17,7 +17,6 @@
 
 ![](https://i.ibb.co/wLNzZDf/2021-07-08-11-24-28.png)
 
-![](https://i.ibb.co/GnQWxHT/2021-07-08-11-24-51.png)
 
 2.挂马在线检测 https://www.maccms.pro/domainDetection?activeIndex=3
 
